@@ -1,18 +1,20 @@
-# Mayak Studio 2.8
+# Mayak Studio 2.9
 
-[**Download for Android · Скачать APK · Descargar APK**](https://raw.githubusercontent.com/povetev2004-droid/mayak-updates/main/Mayak-Studio-2.8.apk)  ·  Android 12+  ·  392 KiB
+[**Download for Android · Скачать APK · Descargar APK**](https://raw.githubusercontent.com/povetev2004-droid/mayak-updates/main/Mayak-Studio-2.9.apk)  ·  Android 12+  ·  396 KiB
 
 A resizable Android widget with 10 designs, local time and weather for each city, battery status, rain alerts and automatic night mode.
 
 ### English
 
-In Mayak Studio 2.7 or earlier, tap **Update** and confirm installation. Your existing settings carry over. For a new installation, open the APK, launch **Mayak Studio** and tap **Add to home screen**.
+In Mayak Studio 2.8 or earlier, tap **Update** and confirm installation. Your existing settings carry over. For a new installation, open the APK, launch **Mayak Studio** and tap **Add to home screen**.
 
 Tap the widget background or its city. Use the selector above the preview to pick a copy. Switch **Time**, **Weather** and **Battery** on or off independently. Keep at least one visible. Each copy remembers its design, temperature unit and 12/24-hour format.
 
 Go to **Weather & alerts → Change** to search for a city. Selecting a result sets **Manual** mode. The clock and forecast stay with that city when you travel or restart the phone. **Auto** follows your phone with permission. Use **Manual** to return to the last saved city. Weather updates need internet access. When weather is hidden, use **Time & taps → Show location with the time** for a city clock.
 
-**New in 2.8** · In **Weather & alerts**, turn on **Nearest weather station** for each widget you want to use it with. This option starts off. Auto location follows the phone as its location updates. Manual location uses the selected city. Tap the weather to see the station, distance and measurement time in the widget’s time zone.
+**New in 2.9** · With **Auto** selected, tap **Update location while traveling** and choose **Allow all the time** in Android for background updates. Mayak can reuse fresh locations already available to Android after about 2 km of travel. It updates the city, forecast and optional station together. When stationary, it aims to check the location about every 30 minutes. Android may delay updates. The widget hides readings for an outdated location. Tap **Auto** again to refresh. Frequent travel can increase data and battery use. Mayak keeps no route history.
+
+In **Weather & alerts**, turn on **Nearest weather station** for each widget you want to use it with. This option starts off. Auto location follows the phone as its location updates. Manual location uses the selected city. Tap the weather to see the station, distance and measurement time in the widget’s time zone.
 
 NOAA receives a request for the approximate area. Mayak uses the nearest reported temperature within 30 km from the last 75 minutes. If none is available, Mayak uses Open-Meteo. The forecast and rain alerts continue to use Open-Meteo. The option adds network traffic during weather updates without starting a new location service or periodic job.
 
@@ -24,13 +26,15 @@ Tap the digits on your home screen to open the alarm list. If the clock app cann
 
 ### Русский
 
-В «Маяк Студия» 2.7 или более ранней версии нажми **Обновить** и подтверди установку. Настройки сохранятся. Для первой установки открой APK, запусти **Mayak Studio** и нажми **Add to home screen**. Чтобы сменить язык, нажми значок с ползунками справа вверху и выбери **Language → Русский**.
+В «Маяк Студия» 2.8 или более ранней версии нажми **Обновить** и подтверди установку. Настройки сохранятся. Для первой установки открой APK, запусти **Mayak Studio** и нажми **Add to home screen**. Чтобы сменить язык, нажми значок с ползунками справа вверху и выбери **Language → Русский**.
 
 Коснись фона или города на виджете. Если копий несколько, выбери нужную в строке над образцом. Под ним включай и выключай **Время**, **Погоду** и **Заряд**. Оставь хотя бы один показатель. У каждой копии свои оформление, единицы температуры и формат времени.
 
 Открой **Погода и оповещения → Сменить** и найди город. После выбора включится режим **Вручную**. Время и прогноз останутся привязаны к городу даже в поездке и после перезагрузки. Режим **Авто** с твоего разрешения определяет местоположение телефона. Через **Вручную** можно вернуть последний сохранённый город. Для свежего прогноза нужен интернет. Когда погода скрыта, в разделе **Часы и нажатия** можно включить **Город рядом с часами**.
 
-**Новое в 2.8** · Открой **Погода и оповещения** и включи **Ближайшая метеостанция** для нужного виджета. По умолчанию этот режим выключен. В режиме **Авто** станция меняется при обновлении местоположения телефона, в режиме **Вручную** выбирается около заданного города. Нажми на погоду, чтобы увидеть станцию, расстояние и местное время замера.
+**Новое в 2.9** · В режиме **Авто** нажми **Обновлять место в поездках** и в настройках Android разреши «Маяку» доступ к местоположению в любом режиме. При перемещении примерно на 2 км «Маяк» может использовать свежие координаты, которые уже получил телефон. Обновляются город, прогноз и выбранная метеостанция. На одном месте «Маяк» проверяет координаты примерно раз в полчаса. Android может задержать обновление. При устаревших координатах виджет скрывает прежнюю погоду. Повторное нажатие **Авто** запускает проверку сразу. В поездках возможен дополнительный расход трафика и заряда. История перемещений не записывается.
+
+Открой **Погода и оповещения** и включи **Ближайшая метеостанция** для нужного виджета. По умолчанию этот режим выключен. В режиме **Авто** станция меняется при обновлении местоположения телефона, в режиме **Вручную** выбирается около заданного города. Нажми на погоду, чтобы увидеть станцию, расстояние и местное время замера.
 
 NOAA получит запрос для примерного района. «Маяк» выберет ближайшую станцию в радиусе 30 км с измерением за последние 75 минут. Если подходящего замера нет, он покажет температуру Open-Meteo. Прогноз и предупреждения о дожде по-прежнему предоставляет Open-Meteo. Новый режим добавляет трафик при обновлении погоды. Для него не нужны дополнительные запросы геолокации или периодические задания.
 
@@ -42,13 +46,15 @@ NOAA получит запрос для примерного района. «М�
 
 ### Español
 
-En Mayak Studio 2.7 o una versión anterior, pulsa **Actualizar** y confirma la instalación. Se conservarán tus ajustes. Para una instalación nueva, abre el APK, inicia **Mayak Studio** y pulsa **Add to home screen**. Para cambiar el idioma, toca el icono de ajustes de la esquina superior derecha y selecciona **Language → Español**.
+En Mayak Studio 2.8 o una versión anterior, pulsa **Actualizar** y confirma la instalación. Se conservarán tus ajustes. Para una instalación nueva, abre el APK, inicia **Mayak Studio** y pulsa **Add to home screen**. Para cambiar el idioma, toca el icono de ajustes de la esquina superior derecha y selecciona **Language → Español**.
 
 Toca el fondo o la ciudad del widget. Si tienes varias copias, elige una encima de la vista previa. Activa o desactiva **Hora**, **Clima** y **Batería**. Deja al menos un dato visible. Cada copia conserva su diseño, unidad de temperatura y formato de hora.
 
 En **Clima y avisos → Cambiar**, busca una ciudad. Al elegirla se activa el modo **Manual**. La hora y el pronóstico seguirán correspondiendo a esa ciudad aunque viajes o reinicies el teléfono. **Auto** usa tu ubicación con tu permiso. Vuelve a **Manual** para recuperar la última ciudad guardada. Actualizar el pronóstico requiere internet. Si ocultas el clima, puedes activar **Hora y toques → Mostrar la ubicación con la hora**.
 
-**Novedades de la versión 2.8** · En **Clima y avisos**, activa **Estación más cercana** en cada widget donde quieras usarla. La opción está desactivada por defecto. En modo **Auto**, la estación cambia al actualizarse la ubicación del teléfono. El modo **Manual** usa la ciudad elegida. Toca el clima para ver la estación, la distancia y la hora local de la medición.
+**Novedades de la versión 2.9** · En modo **Auto**, pulsa **Actualizar ubicación al viajar** y permite el acceso a la ubicación en todo momento en Android. Tras un desplazamiento de unos 2 km, Mayak puede aprovechar las ubicaciones recientes que ya tiene el teléfono para actualizar la ciudad, el pronóstico y la estación si la tienes activada. Si no te mueves, intenta comprobar la ubicación cada media hora. Android puede retrasar las actualizaciones. El widget oculta el clima si la ubicación está desactualizada. Vuelve a pulsar **Auto** para actualizarla. Los viajes pueden aumentar el consumo de datos y batería. Mayak no guarda el historial de recorridos.
+
+En **Clima y avisos**, activa **Estación más cercana** en cada widget donde quieras usarla. La opción está desactivada por defecto. En modo **Auto**, la estación cambia al actualizarse la ubicación del teléfono. El modo **Manual** usa la ciudad elegida. Toca el clima para ver la estación, la distancia y la hora local de la medición.
 
 NOAA recibe una consulta para la zona aproximada. Mayak elige la estación más cercana en un radio de 30 km que haya medido la temperatura en los últimos 75 minutos. Si no hay mediciones válidas, se usa Open-Meteo. El pronóstico y las alertas de lluvia siguen usando Open-Meteo. La opción añade tráfico de datos durante las actualizaciones del clima sin nuevas solicitudes de ubicación ni tareas periódicas.
 
@@ -60,9 +66,9 @@ Toca los dígitos en la pantalla de inicio para ver las alarmas. Si la lista no 
 
 ### APK
 
-- Android package `app.mayak.studio` · version 2.8 (22)
+- Android package `app.mayak.studio` · version 2.9 (23)
 - [Version information](./latest.json)
-- SHA-256 `892a5176c81574466fa6e9ab4aa7b8a508854549e479bdc3e10f91522a342678`
+- SHA-256 `198cce71b74cc254ab58ee3498a2353aaad4d628edb326090f29a8bad1daa58c`
 - Mayak Studio installs alongside the original Mayak 2.1.1.
 - Optional local observations from [NOAA Aviation Weather Center](https://aviationweather.gov/data/api/).
 - Forecast and weather data from [Open-Meteo](https://open-meteo.com/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
