@@ -1,12 +1,12 @@
-# Mayak Studio 3.0
+# Mayak Studio 3.0.1
 
-[**Download for Android · Скачать APK · Descargar APK**](https://raw.githubusercontent.com/povetev2004-droid/mayak-updates/main/Mayak-Studio-3.0.apk)  ·  Android 12+  ·  2612 KiB
+[**Download for Android · Скачать APK · Descargar APK**](https://raw.githubusercontent.com/povetev2004-droid/mayak-updates/main/Mayak-Studio-3.0.1.apk)  ·  Android 12+  ·  2616 KiB
 
 A resizable Android widget with 10 designs, local time and weather for each city, battery status, rain alerts and automatic night mode.
 
 ### English
 
-In Mayak Studio 2.9 or earlier, tap **Update** and confirm installation. Your existing settings carry over. For a new installation, open the APK, launch **Mayak Studio** and tap **Add to home screen**.
+In Mayak Studio 3.0 or earlier, tap **Update** and confirm installation. Your existing settings carry over. For a new installation, open the APK, launch **Mayak Studio** and tap **Add to home screen**.
 
 Tap the widget background or its city. Use the selector above the preview to pick a copy. Switch **Time**, **Weather** and **Battery** on or off independently. Keep at least one visible. Each copy remembers its design, temperature unit and 12/24-hour format.
 
@@ -16,7 +16,9 @@ With **Auto** selected, tap **Update location while traveling** and choose **All
 
 In **Weather & alerts**, turn on **Nearest weather station** for each widget you want to use it with. This option starts off. Auto location follows the phone as its location updates. Manual location uses the selected city. Tap the weather to see the station, distance and measurement time in the widget’s time zone.
 
-**New in 3.0** · If Android cannot name your town, Mayak checks an offline directory. **≈** marks a nearby place within 6 km. It may be a district or a neighboring town. The forecast stays at your location.
+**Fixed in 3.0.1** · A temporary location timeout while changing designs no longer hides a recent city and valid weather. The original location still expires after 45 minutes. Tap **Auto** to try again. With background access, the existing weather job can retry if you leave settings while an expired location is being refreshed.
+
+If Android cannot name your town, Mayak checks an offline directory. **≈** marks a nearby place within 6 km. It may be a district or a neighboring town. The forecast stays at your location.
 
 With station readings on, NOAA receives the approximate area. If NOAA has no recent reading and a backup check is due, Mayak can send IEM up to eight nearby station codes. The codes indicate the general area. The request omits your phone’s coordinates. Both services may use some of the same stations. Mayak chooses the nearest valid reading from the responding source within 30 km and 75 minutes. Coverage varies. Open-Meteo provides the fallback temperature, forecast and rain alerts. This can add data traffic during weather updates. No extra periodic tasks or location requests are needed.
 
@@ -28,7 +30,7 @@ Tap the digits on your home screen to open the alarm list. If the clock app cann
 
 ### Русский
 
-В «Маяк Студия» 2.9 или более ранней версии нажми **Обновить** и подтверди установку. Настройки сохранятся. Для первой установки открой APK, запусти **Mayak Studio** и нажми **Add to home screen**. Чтобы сменить язык, нажми значок с ползунками справа вверху и выбери **Language → Русский**.
+В «Маяк Студия» 3.0 или более ранней версии нажми **Обновить** и подтверди установку. Настройки сохранятся. Для первой установки открой APK, запусти **Mayak Studio** и нажми **Add to home screen**. Чтобы сменить язык, нажми значок с ползунками справа вверху и выбери **Language → Русский**.
 
 Коснись фона или города на виджете. Если копий несколько, выбери нужную в строке над образцом. Под ним включай и выключай **Время**, **Погоду** и **Заряд**. Оставь хотя бы один показатель. У каждой копии свои оформление, единицы температуры и формат времени.
 
@@ -38,7 +40,9 @@ Tap the digits on your home screen to open the alarm list. If the clock app cann
 
 Открой **Погода и оповещения** и включи **Ближайшая метеостанция** для нужного виджета. По умолчанию этот режим выключен. В режиме **Авто** станция меняется при обновлении местоположения телефона, в режиме **Вручную** выбирается около заданного города. Нажми на погоду, чтобы увидеть станцию, расстояние и местное время замера.
 
-**Новое в 3.0** · Если Android не определил город, «Маяк» проверит встроенный справочник. Знак **≈** отмечает ближайшее название в пределах 6 км. Это может быть район или соседний населённый пункт. Координаты прогноза остаются прежними.
+**Исправлено в 3.0.1** · Если при смене дизайна телефон не успел повторно определить место, виджет сохраняет город и ещё действующую погоду. Координаты действуют 45 минут с момента последнего успешного определения. Для повторной проверки нажми **Авто**. Если закрыть настройки во время обновления устаревшего места, «Маяк» сможет повторить проверку при наличии фонового доступа.
+
+Если Android не определил город, «Маяк» проверит встроенный справочник. Знак **≈** отмечает ближайшее название в пределах 6 км. Это может быть район или соседний населённый пункт. Координаты прогноза остаются прежними.
 
 При включённой метеостанции NOAA получает примерный район. Если у NOAA нет свежего замера и пришло время обновить резервные данные, «Маяк» может отправить в IEM до восьми кодов ближайших станций. По кодам можно определить примерный район. Координаты телефона в этот запрос не входят. Сервисы могут использовать одни и те же станции. «Маяк» выбирает ближайший подходящий замер из ответа сервиса за последние 75 минут в радиусе 30 км. Покрытие зависит от местности. Если замеров нет, температуру даёт Open-Meteo. Прогноз и оповещения о дожде тоже поступают от Open-Meteo. Резервный запрос добавляет трафик при обновлении погоды. Дополнительных запросов геолокации и периодических заданий нет.
 
@@ -50,7 +54,7 @@ Tap the digits on your home screen to open the alarm list. If the clock app cann
 
 ### Español
 
-En Mayak Studio 2.9 o una versión anterior, pulsa **Actualizar** y confirma la instalación. Se conservarán tus ajustes. Para una instalación nueva, abre el APK, inicia **Mayak Studio** y pulsa **Add to home screen**. Para cambiar el idioma, toca el icono de ajustes de la esquina superior derecha y selecciona **Language → Español**.
+En Mayak Studio 3.0 o una versión anterior, pulsa **Actualizar** y confirma la instalación. Se conservarán tus ajustes. Para una instalación nueva, abre el APK, inicia **Mayak Studio** y pulsa **Add to home screen**. Para cambiar el idioma, toca el icono de ajustes de la esquina superior derecha y selecciona **Language → Español**.
 
 Toca el fondo o la ciudad del widget. Si tienes varias copias, elige una encima de la vista previa. Activa o desactiva **Hora**, **Clima** y **Batería**. Deja al menos un dato visible. Cada copia conserva su diseño, unidad de temperatura y formato de hora.
 
@@ -60,7 +64,9 @@ En modo **Auto**, pulsa **Actualizar ubicación al viajar** y permite el acceso 
 
 En **Clima y avisos**, activa **Estación más cercana** en cada widget donde quieras usarla. La opción está desactivada por defecto. En modo **Auto**, la estación cambia al actualizarse la ubicación del teléfono. El modo **Manual** usa la ciudad elegida. Toca el clima para ver la estación, la distancia y la hora local de la medición.
 
-**Novedades de la versión 3.0** · Si Android no identifica la ciudad, Mayak consulta un directorio sin conexión. El signo **≈** indica una localidad a un máximo de 6 km. Puede ser un barrio o una población vecina. Las coordenadas del pronóstico se mantienen.
+**Corrección en 3.0.1** · Si el teléfono tarda en confirmar la ubicación al cambiar de diseño, el widget conserva la ciudad reciente y los datos del tiempo aún válidos. La ubicación caduca a los 45 minutos desde la última confirmación. Toca **Auto** para volver a intentarlo. Con acceso en segundo plano, Mayak puede repetir la consulta si cierras los ajustes mientras actualiza una ubicación caducada.
+
+Si Android no identifica la ciudad, Mayak consulta un directorio sin conexión. El signo **≈** indica una localidad a un máximo de 6 km. Puede ser un barrio o una población vecina. Las coordenadas del pronóstico se mantienen.
 
 Con la opción de estación activa, NOAA recibe la zona aproximada. Si NOAA no tiene una lectura reciente y toca consultar el respaldo, Mayak puede enviar a IEM hasta ocho códigos de estaciones cercanas. Los códigos indican la zona aproximada. La consulta no incluye las coordenadas del teléfono. Los dos servicios pueden usar las mismas estaciones. Mayak elige la lectura válida más cercana de la fuente consultada en un radio de 30 km durante los últimos 75 minutos. La cobertura varía. Open-Meteo aporta la temperatura si faltan mediciones, el pronóstico y los avisos de lluvia. La consulta de respaldo puede consumir datos adicionales sin añadir solicitudes de ubicación ni tareas periódicas.
 
@@ -72,9 +78,9 @@ Toca los dígitos en la pantalla de inicio para ver las alarmas. Si la lista no 
 
 ### APK
 
-- Android package `app.mayak.studio` · version 3.0 (24)
+- Android package `app.mayak.studio` · version 3.0.1 (25)
 - [Version information](./latest.json)
-- SHA-256 `21ff4da4b6d19a5280700b9d8500f1a71cdeaf108e6e23bc86fe11209334eea9`
+- SHA-256 `c1daed49d95a529684c8f86583130b9bc6b58dbc150d184a4fb53bc19daca4ad`
 - Mayak Studio installs alongside the original Mayak 2.1.1.
 - Station observations and station metadata from [NOAA Aviation Weather Center](https://aviationweather.gov/data/api/) and [Iowa Environmental Mesonet, Iowa State University](https://mesonet.agron.iastate.edu/).
 - Offline town index adapted from [GeoNames cities1000](https://download.geonames.org/export/dump/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Selected place names normalized, coordinates rounded and entries indexed by region.
